@@ -4,7 +4,7 @@ import { Link, useLocation } from "react-router-dom";
 import { FiDownload, FiMenu, FiX } from "react-icons/fi";
 import ShootingStar from "./ShootingStar";
 import SatelliteLogo from "../assets/Satellite.svg";
-import skillsBackground from "../assets/projects/project-1.jpg";
+import skillsBackground from "../assets/projects/skills_background.jpg";
 import achievementsBackground from "../assets/projects/achievements.jpg";
 import projectsBackground from "../assets/projects/project-3.jpg";
 
